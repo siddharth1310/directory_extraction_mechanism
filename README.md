@@ -1,0 +1,1 @@
+# directory_extraction_mechanism
