@@ -26,6 +26,9 @@ class FileType(str, Enum):
     csv = "csv"
     json = "json"
     html = "html"
+    png = "png"
+    jpg = "jpg"
+    jpeg = "jpeg"
 
 
 class DuplicatePolicy(str, Enum):
